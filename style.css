@@ -1,0 +1,64 @@
+/* داخل ملف style.css */
+body {
+    background-color: #F1EDED;
+	
+	color: navy;
+	
+}
+h1 {Responsive Web Design
+
+    
+		
+margin-left:20px;
+text-align:center;
+	
+}
+
+h2 {
+Responsive :Web Design;
+margin-left : 10px;
+text-align:left;
+}
+p {Responsive :Web Design;	
+margin-left : 20px;
+text-indent:30px;
+text-align:left; 	
+font-size :16;
+line-height : 2;
+} 
+
+table, th,tr{
+	width:60%;
+	padding-left : 10px;
+	cursor:pointer;
+	background-color:#D5E4F2;
+	border-collapse:collapse ;
+	font-style: bold ;
+	text-align: center;
+	letter-spacing: 1px;
+	border-style: solid;
+	border-width: 1px;
+vertical-align:middle;
+}
+table ,td {
+	width:60%;
+	background-color: #E8E8E9;
+	border-style: solid;
+	border-width: 1px;
+}
+form {
+	width:50%;
+	padding-top:20px;
+	padding-left:20px;
+	padding-right:20px;
+	padding-bottom:20px;
+	margin-left:50px;
+	margin-right:50px;
+	background-color: #E8E8E9;
+	border-style: solid;
+	border-width: 1px;
+}
+
+	
+	
+		
